@@ -42,5 +42,6 @@ return {
   },
   keys = {
     { "<leader>uB", "<cmd>Gitsigns toggle_current_line_blame<cr>", desc = "Toggle Git Blame Line" },
+    { "<leader>ghm", "<cmd>GitsignsBranchBase<cr>", desc = "Toggle Base (branch vs main)" },
   },
 }
